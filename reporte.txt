@@ -1,0 +1,26 @@
+REPORTE DE PRODUCTOS
+
+Codigo: 12345
+Nombre: USB
+Precio: Q49.99
+Stock: 38
+Vendidos: 5
+---------------------
+Codigo: 1234567
+Nombre: Teclado
+Precio: Q150
+Stock: 24
+Vendidos: 5
+---------------------
+Codigo: 12345678
+Nombre: Mouse
+Precio: Q100.9
+Stock: 18
+Vendidos: 5
+---------------------
+Codigo: 123456789
+Nombre: Cable tipo C
+Precio: Q59.98
+Stock: 21
+Vendidos: 4
+---------------------
